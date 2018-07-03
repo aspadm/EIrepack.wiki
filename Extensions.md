@@ -42,7 +42,7 @@ ldb |
 fig | 
 lnk | 
 mat |    
-mmp | 
+[mmp](./mmp) | Texture file
 mod | 
 pdb | 
 qdb | 

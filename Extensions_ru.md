@@ -42,7 +42,7 @@ ldb |
 fig | 
 lnk | 
 mat |    
-mmp | 
+[mmp](./mmp_ru) | Текстура
 mod | 
 pdb | 
 qdb | 
