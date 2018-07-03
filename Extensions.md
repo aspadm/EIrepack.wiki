@@ -10,7 +10,9 @@ dll | Dynamic Link Library
 exe | Windows Executable File
 ini | Text-based settings file
 mp3 | MP3 Audio File
+rtf | Rich text format
 txt | Text file
+wav | Waveform audio
 
 ### First level formats  
 (can be founded in game folders)
@@ -33,6 +35,17 @@ extension | description
 adb | 
 anm | 
 bon | 
+dat | 
+db | 
+idb | 
+ldb | 
 fig | 
 lnk | 
+mat |    
 mmp | 
+mod | 
+pdb | 
+qdb | 
+scr | 
+sdb | 
+udb | 

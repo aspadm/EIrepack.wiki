@@ -10,7 +10,9 @@ dll | Динамически подключаемая библиотека
 exe | Исполняемый файл Windows
 ini | Текстовый формат хранения настроек
 mp3 | MP3 аудио-файл
+rtf | Rich text format
 txt | Текстовый файл
+wav | Waveform аудио-файл
 
 ### Форматы первого уровня  
 (можно встретить в папках игры)
@@ -33,6 +35,17 @@ mq |
 adb | 
 anm | 
 bon | 
+dat | 
+db | 
+idb | 
+ldb | 
 fig | 
 lnk | 
+mat |    
 mmp | 
+mod | 
+pdb | 
+qdb | 
+scr | 
+sdb | 
+udb | 
