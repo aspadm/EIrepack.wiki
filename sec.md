@@ -53,3 +53,13 @@ After that if ```water != 0```:
 ```c
 uint water_visible[16][16]; // 1 if visible
 ```
+
+### Additional information  
+Normal unpacking (10 bits for z, 11 for x and y):  
+```c
+uint packed_normal;
+
+float x = ((float)((packed_normal >> 11) & 0x7FF) - 1000.0f) / 1000.0f;
+float y = ((float)(packed_normal & 0x7FF) - 1000.0f) / 1000.0f;
+float z = (float)(packed_normal >> 22) / 1000.0f;
+```

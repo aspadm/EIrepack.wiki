@@ -53,3 +53,13 @@ ushort water_textures[16][16];
 ```c
 uint water_visible[16][16]; // 1 если тайл воды виден
 ```
+
+### Дополнительная информация  
+Распаковка нормали (10 битов на ось z, по 11 на x и y):  
+```c
+uint packed_normal;
+
+float x = ((float)((packed_normal >> 11) & 0x7FF) - 1000.0f) / 1000.0f;
+float y = ((float)(packed_normal & 0x7FF) - 1000.0f) / 1000.0f;
+float z = (float)(packed_normal >> 22) / 1000.0f;
+```
