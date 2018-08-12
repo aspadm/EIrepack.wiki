@@ -22,8 +22,8 @@ extension | description
 [cam](./cam) | Camera settings
 grp | 
 mob | 
-mpr | 
-mq | 
+[mpr](./mpr) | Map file (archive)
+mq | Multiplayer quest script
 [reg](./reg) | Packed INI file
 [res](./res) | Resources file
 
@@ -32,20 +32,22 @@ mq |
 
 extension | description
 ---|---
-adb | 
-anm | 
-bon | 
+adb | Animation database
+anm | Animation
+bon | Links mesh part to bones
 dat | 
-db | 
-idb | 
-ldb | 
-fig | 
-lnk | 
-mat |    
+db | Database
+idb | Items database
+ldb | Levers database
+fig | 3d mesh
+lnk | Bones hierarchy
+mat | Material info (?)
 [mmp](./mmp) | Texture file
 mod | 
-pdb | 
-qdb | 
-scr | 
-sdb | 
-udb | 
+mp | Map header file
+pdb | Perks database
+qdb | Quests database
+sec | Terrain chunk
+scr | Script file (?)
+sdb | Spells database
+udb | Units database
