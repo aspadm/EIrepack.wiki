@@ -25,10 +25,10 @@ mob |
 [mpr](./mpr) | Map file (archive)
 mq | Multiplayer quest script
 [reg](./reg) | Packed INI file
-[res](./res) | Resources file
+[res](./res) | Resources file (archive)
 
 ### Second level formats  
-(can be founded after unpacking)
+(can be founded after unpacking archives)
 
 extension | description
 ---|---
@@ -44,10 +44,10 @@ lnk | Bones hierarchy
 mat | Material info (?)
 [mmp](./mmp) | Texture file
 mod | 
-mp | Map header file
+[mp](./mp) | Map header file
 pdb | Perks database
 qdb | Quests database
-sec | Terrain chunk
+[sec](./sec) | Terrain chunk
 scr | Script file (?)
 sdb | Spells database
 udb | Units database
