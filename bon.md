@@ -9,6 +9,8 @@ Position of 3d mesh parts
 This file is RES archive.  
 Internal file names equal to 3d mesh parts names.  
 
+*In some rare cases, file already "internal", i.e. not need to unpack as RES.*
+
 Files content:
 
 ```c
