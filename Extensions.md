@@ -20,10 +20,10 @@ wav | Waveform audio
 extension | description
 ---|---
 [cam](./cam) | Camera settings
-grp | 
-mob | 
+[grp](./grp) | AI graph
+[mob](./mob) | Map file (objects)
 [mpr](./mpr) | Map file (archive)
-mq | Multiplayer quest script
+[mq](./mq) | Multiplayer quest (archive)
 [reg](./reg) | Packed INI file
 [res](./res) | Resources file (archive)
 
@@ -32,22 +32,22 @@ mq | Multiplayer quest script
 
 extension | description
 ---|---
-adb | Animation database
-anm | Animation
-bon | Links mesh part to bones
-dat | 
-db | Database
-idb | Items database
-ldb | Levers database
-fig | 3d mesh
-lnk | Bones hierarchy
-mat | Material info (?)
+[adb](./adb) | Animation database
+[anm](./anm) | Animation (archive)
+[bon](./bon) | Links mesh part to bones
+[dat](./dat) | Binary data
+[db](./db)  | Database
+[idb](./db) | Items database
+[ldb](./db) | Levers database
+[fig](./fig) | 3d mesh
+[lnk](./lnk) | Bones hierarchy
+[mat](./mat) | Material info (?)
 [mmp](./mmp) | Texture file
-mod | 
+[mod](./mod) | 3d model (archive)
 [mp](./mp) | Map header file
-pdb | Perks database
-qdb | Quests database
+[pdb](./db) | Perks database
+[qdb](./db) | Quests database
 [sec](./sec) | Terrain chunk
-scr | Script file (?)
-sdb | Spells database
-udb | Units database
+[scr](./scr) | Script file (?)
+[sdb](./db) | Spells database
+[udb](./db) | Units database
