@@ -13,7 +13,7 @@ struct header
 {
     uint magic; // 74 F7 4B CF
 
-    byte water;
+    byte liquids;
 };
 ```
 
@@ -32,9 +32,9 @@ struct vertex
 struct vertex land_vertex_array[33][33];
 ```
 
-Если ```water != 0```, то есть дополнительный набор вершин:
+Если ```liquids != 0```, то есть дополнительный набор вершин:
 ```c
-struct vertex water_vertex_array[33][33];
+struct vertex liquids_vertex_array[33][33];
 ```
 
 Далее расположена текстурная информация:
@@ -43,16 +43,19 @@ struct vertex water_vertex_array[33][33];
 ushort land_textures[16][16];
 ```
 
-Если ```water != 0```, то есть дополнительный набор текстур:
+Если ```liquids != 0```, то есть дополнительный набор текстур:
 ```c
-ushort water_textures[16][16];
+ushort liquids_textures[16][16];
 ```
 
 И в конце файла, если ```water != 0```:
 
 ```c
-uint water_visible[16][16]; // 1 если тайл воды виден
+uint liquids_tile_material_index[16][16];
 ```
+
+Материалы задаются в MP файле.  
+Если индекс материала = 65535, то тайл не текстурируется.
 
 ### Дополнительная информация  
 #### Распаковка нормали

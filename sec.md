@@ -13,7 +13,7 @@ struct header
 {
     uint magic; // 74 F7 4B CF
 
-    byte water;
+    byte liquids;
 };
 ```
 
@@ -32,9 +32,9 @@ struct vertex
 struct vertex land_vertex_array[33][33];
 ```
 
-If ```water != 0``` there are additional vertex table:
+If ```liquids != 0``` there are additional vertex table:
 ```c
-struct vertex water_vertex_array[33][33];
+struct vertex liquids_vertex_array[33][33];
 ```
 
 After that lay texture information:
@@ -43,16 +43,19 @@ After that lay texture information:
 ushort land_textures[16][16];
 ```
 
-If ```water != 0``` there are additional textures table:
+If ```liquids != 0``` there are additional textures table:
 ```c
-ushort water_textures[16][16];
+ushort liquids_textures[16][16];
 ```
 
-After that if ```water != 0```:
+After that if ```liquids != 0```:
 
 ```c
-uint water_visible[16][16]; // 1 if visible
+uint liquids_tile_material_index[16][16];
 ```
+
+Materials are declared in MP file.  
+If material index == 65535, tile not textured.
 
 ### Additional information  
 #### Normal unpacking

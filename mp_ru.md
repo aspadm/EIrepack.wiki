@@ -23,12 +23,12 @@ struct header
     uint tiles_count;
     uint tile_size;
 
-    uint objects_count;
+    uint materials_count;
     uint animated_tiles_count;
 };
 ```
 
-После него находится ```struct object object_array[header.objects_count];```:  
+После него находится ```struct material materials_array[header.materials_count];```:  
 
 ```c
 enum terrain_type
@@ -36,11 +36,11 @@ enum terrain_type
     TOT_UNDEF,              // Не задано
     TOT_TERRAIN,            // Базовый ландшафт
     TOT_WATER_NOTEXTURE,    // Вода без текстуры
-    TOT_WATER,              // Текстурированная вода
     TOT_GRASS               // Текстурированная трава
+    TOT_WATER,              // Текстурированная вода
 };
 
-struct object
+struct material
 {
     uint type; // используются значения из enum terrain_type
     
@@ -55,9 +55,28 @@ struct object
 };
 ```
 
-Затем ```uint id_array[tiles_count];``` - звук шагов?
+Затем ```uint id_array[tiles_count];``` - указание типа тайла:  
 
-В самом конце - ```struct animated animated_tiles[animated_tiles_count];```:
+id|type
+---|---
+0|grass
+1|ground
+2|stone
+3|sand
+4|rock
+5|field
+6|water
+7|road
+8|(empty)
+9|snow
+10|ice
+11|drygrass
+12|snowballs
+13|lava
+14|swamp
+15|highrock
+
+В самом конце - ```struct animated animated_tiles[animated_tiles_count];``` (может быть пустым):
 
 ```c
 struct animated

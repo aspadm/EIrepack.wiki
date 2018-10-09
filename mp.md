@@ -23,12 +23,12 @@ struct header
     uint tiles_count;
     uint tile_size;
 
-    uint objects_count;
+    uint materials_count;
     uint animated_tiles_count;
 };
 ```
 
-Next to it ```struct object object_array[header.objects_count];```:  
+Next to it ```struct material materials_array[header.materials_count];```:  
 
 ```c
 enum terrain_type
@@ -36,11 +36,11 @@ enum terrain_type
     TOT_UNDEF,              // Unidentified
     TOT_TERRAIN,            // Base terrain type
     TOT_WATER_NOTEXTURE,    // Water without texture
-    TOT_WATER,              // Textured water
     TOT_GRASS               // Textured grass
+    TOT_WATER,              // Textured water
 };
 
-struct object
+struct material
 {
     uint type; // use enum terrain_type
     
@@ -55,9 +55,29 @@ struct object
 };
 ```
 
-After that placed ```uint id_array[tiles_count];``` - step sounds?
+After that placed ```uint id_array[tiles_count];```, which set tile type:  
 
-At the end placed ```struct animated animated_tiles[animated_tiles_count];```:
+id|type
+---|---
+0|grass
+1|ground
+2|stone
+3|sand
+4|rock
+5|field
+6|water
+7|road
+8|(empty)
+9|snow
+10|ice
+11|drygrass
+12|snowballs
+13|lava
+14|swamp
+15|highrock
+
+
+At the end placed ```struct animated animated_tiles[animated_tiles_count];``` (can be empty):
 
 ```c
 struct animated
