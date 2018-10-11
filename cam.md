@@ -7,7 +7,7 @@ Cameras settings
 
 ### Visualization
 
-![cam structure svg image](./images/cam.svg)
+![cam structure png image](./images/cam.png)
 
 ### Structure  
 File don't contain header.  
