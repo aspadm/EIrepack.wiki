@@ -5,6 +5,10 @@
 ### Description  
 Cameras settings
 
+### Visualization
+
+![cam structure svg image](./images/cam.svg)
+
 ### Structure  
 File don't contain header.  
 All file is 36 bytes records:
