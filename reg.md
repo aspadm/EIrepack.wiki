@@ -2,6 +2,10 @@
 
 ## Format: REG
 
+### Visualization
+
+![reg structure png image](./images/reg.png)
+
 ### Description  
 Packed INI file
 
@@ -10,13 +14,15 @@ File contain small header:
 
 ```c
 uint magic; // FB 3E AB 45
-uint sections_count;
+ushort sections_count;
 ```
 
 After that lay array of sections offsets:
 ```c
 typedef struct
 {
+    ushort unknown;
+    uint offset;
 } section_offset;
 
 section_offset offsets[sections_count];

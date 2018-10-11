@@ -52,7 +52,7 @@ ushort land_textures[16][16];
 ushort liquids_textures[16][16];
 ```
 
-И в конце файла, если ```water != 0```:
+И в конце файла, если ```liquids != 0```:
 
 ```c
 ushort liquids_tile_material_index[16][16];

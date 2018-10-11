@@ -5,18 +5,24 @@
 ### Описание  
 Упакованный INI файл
 
+### Визуализация
+
+![структура reg, png изображение](./images/reg.png)
+
 ### Структура  
 Файл начинается с маленького заголовка:
 
 ```c
 uint magic; // FB 3E AB 45
-uint sections_count;
+ushort sections_count;
 ```
 
 После него хранится массив смещений секций:
 ```c
 typedef struct
 {
+    ushort unknown;
+    uint offset;
 } section_offset;
 
 section_offset offsets[sections_count];
