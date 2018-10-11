@@ -5,6 +5,10 @@
 ### Описание  
 Заголовочный файл уровня
 
+### Визуализация
+
+![структура mp, png изображение](./images/mp.png)
+
 ### Структура  
 Файл начинается с заголовка:  
 
@@ -23,7 +27,7 @@ struct header
     uint tiles_count;
     uint tile_size;
 
-    uint materials_count;
+    ushort materials_count;
     uint animated_tiles_count;
 };
 ```
@@ -33,7 +37,6 @@ struct header
 ```c
 enum terrain_type
 {
-    TOT_UNDEF,              // Не задано
     TOT_TERRAIN,            // Базовый ландшафт
     TOT_WATER_NOTEXTURE,    // Вода без текстуры
     TOT_GRASS               // Текстурированная трава

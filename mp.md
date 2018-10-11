@@ -5,6 +5,10 @@
 ### Description  
 Map header file
 
+### Visualization
+
+![mp structure png image](./images/mp.png)
+
 ### Structure  
 File contain one header:  
 
@@ -23,7 +27,7 @@ struct header
     uint tiles_count;
     uint tile_size;
 
-    uint materials_count;
+    ushort materials_count;
     uint animated_tiles_count;
 };
 ```
@@ -33,7 +37,6 @@ Next to it ```struct material materials_array[header.materials_count];```:
 ```c
 enum terrain_type
 {
-    TOT_UNDEF,              // Unidentified
     TOT_TERRAIN,            // Base terrain type
     TOT_WATER_NOTEXTURE,    // Water without texture
     TOT_GRASS               // Textured grass
