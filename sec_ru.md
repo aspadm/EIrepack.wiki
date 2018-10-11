@@ -5,6 +5,10 @@
 ### Описание  
 Сектор карты (участок)
 
+### Визуализация
+
+![структура sec, png изображение](./images/sec.png)
+
 ### Структура  
 Файл начинается с заголовка:  
 
@@ -51,7 +55,7 @@ ushort liquids_textures[16][16];
 И в конце файла, если ```water != 0```:
 
 ```c
-uint liquids_tile_material_index[16][16];
+ushort liquids_tile_material_index[16][16];
 ```
 
 Материалы задаются в MP файле.  

@@ -5,6 +5,10 @@
 ### Description  
 Map chunk (section)
 
+### Visualization
+
+![sec structure png image](./images/sec.png)
+
 ### Structure  
 File contain one header:  
 
@@ -51,7 +55,7 @@ ushort liquids_textures[16][16];
 After that if ```liquids != 0```:
 
 ```c
-uint liquids_tile_material_index[16][16];
+ushort liquids_tile_material_index[16][16];
 ```
 
 Materials are declared in MP file.  
