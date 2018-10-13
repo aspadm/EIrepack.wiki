@@ -5,6 +5,10 @@
 ### Description  
 Resource archive
 
+### Visualization
+
+![res structure png image](./images/res.png)
+
 ### Structure  
 File contain one header:
 
@@ -39,7 +43,7 @@ struct file_info
 struct file_info files_info[header.table_size];
 ```
 
-After filetable lay name chars:
+After filetable lay packed name chars:
 ```c
 char names[header.names_size];
 ```
