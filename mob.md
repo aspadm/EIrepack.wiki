@@ -5,6 +5,11 @@
 ### Description  
 Map objects description
 
+### Visualization
+
+![mob structure png image](./images/mob.png)  
+**note: there are only node types**  
+
 ### Structure  
 This file has tree-like structure with labels. Each node has next format:  
 ```c
