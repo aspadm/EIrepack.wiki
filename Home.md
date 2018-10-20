@@ -11,6 +11,7 @@ This project definately not related with original game and/or it's rightholders.
 - [List of known file formats](./Extensions)
 - [Common principles of file unpacking](./unpacking)
 - [Technical notes](./notes)
+- [Useful links](./links)
 
 ### Thanks
 - Demoth (aka Demothorg)
