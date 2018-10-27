@@ -44,6 +44,7 @@ un: # unit
     fe # female
     ma # male
   mo: # monster
+    co # column (menu)
     un # unicorn
     cu # Curse
     be # beholder
