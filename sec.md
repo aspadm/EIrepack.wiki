@@ -95,9 +95,9 @@ Vertices are joined in polygons with saw-like pattern; 4 vertices forms 2 triang
 ```
  0   1 2
    *-*-*
-   |/|/| ~
+   |\|\| ~
 33 *-*-*
-   |/|/| ~
+   |\|\| ~
 66 *-*-*
     ~ ~  ~
 ```
