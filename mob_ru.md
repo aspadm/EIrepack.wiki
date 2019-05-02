@@ -42,7 +42,7 @@ Rectangle | |
 String | | ascii строка
 StringArray | >4 | массив строк
 StringEncrypted | >4 | зашифрованный скрипт уровня
-UnitStats | 180 | параметры существа
+UnitStats | 172 | параметры существа
 Unknown | |
 
 Список возможных type_id:
