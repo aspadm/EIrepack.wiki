@@ -42,7 +42,7 @@ Rectangle | |
 String | | ascii string
 StringArray | >4 | array with strings
 StringEncrypted | >4 | contain encrypted world script
-UnitStats | 180 | unit parameters
+UnitStats | 172 | unit parameters
 Unknown | |
 
 All type_id's:
